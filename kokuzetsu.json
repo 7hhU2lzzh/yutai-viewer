@@ -34395,5 +34395,40 @@
     "kenri_year": 2026,
     "kenri_month": 5,
     "firms": {}
+  },
+  "2026_2_7689": {
+    "code": "7689",
+    "name": "コパ・コーポレーション",
+    "kenri_year": 2026,
+    "kenri_month": 2,
+    "firms": {}
+  },
+  "2026_3_5992": {
+    "code": "5992",
+    "name": "中央発條",
+    "kenri_year": 2026,
+    "kenri_month": 3,
+    "firms": {}
+  },
+  "2026_3_6072": {
+    "code": "6072",
+    "name": "地盤ネットホールディングス",
+    "kenri_year": 2026,
+    "kenri_month": 3,
+    "firms": {}
+  },
+  "2026_4_6305": {
+    "code": "6305",
+    "name": "日立建機",
+    "kenri_year": 2026,
+    "kenri_month": 4,
+    "firms": {}
+  },
+  "2026_9_6072": {
+    "code": "6072",
+    "name": "地盤ネットホールディングス",
+    "kenri_year": 2026,
+    "kenri_month": 9,
+    "firms": {}
   }
 }
