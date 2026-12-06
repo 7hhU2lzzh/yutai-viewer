@@ -34506,5 +34506,12 @@
     "kenri_year": 2026,
     "kenri_month": 12,
     "firms": {}
+  },
+  "2026_4_391A": {
+    "code": "391A",
+    "name": "null",
+    "kenri_year": 2026,
+    "kenri_month": 4,
+    "firms": {}
   }
 }
