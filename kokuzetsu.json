@@ -34495,7 +34495,8 @@
     "kenri_year": 2026,
     "kenri_month": 12,
     "firms": {
-      "rvol": "2026/11/25"
+      "rvol": "2026/11/25",
+      "nvol": "2026/12/15"
     }
   },
   "2026_5_3454": {
@@ -34554,6 +34555,34 @@
     "name": "null",
     "kenri_year": 2026,
     "kenri_month": 4,
+    "firms": {}
+  },
+  "2026_3_6200": {
+    "code": "6200",
+    "name": "インソース",
+    "kenri_year": 2026,
+    "kenri_month": 3,
+    "firms": {}
+  },
+  "2026_6_415A": {
+    "code": "415A",
+    "name": "ＧＭＯ　ＴＥＣＨホールディングス",
+    "kenri_year": 2026,
+    "kenri_month": 6,
+    "firms": {}
+  },
+  "2026_9_6200": {
+    "code": "6200",
+    "name": "インソース",
+    "kenri_year": 2026,
+    "kenri_month": 9,
+    "firms": {}
+  },
+  "2026_12_5250": {
+    "code": "5250",
+    "name": "ＧＭＯプライム・ストラテジー",
+    "kenri_year": 2026,
+    "kenri_month": 12,
     "firms": {}
   }
 }
