@@ -34641,5 +34641,19 @@
     "kenri_year": 2026,
     "kenri_month": 3,
     "firms": {}
+  },
+  "2026_1_4445": {
+    "code": "4445",
+    "name": "リビン・テクノロジーズ",
+    "kenri_year": 2026,
+    "kenri_month": 1,
+    "firms": {}
+  },
+  "2026_10_3287": {
+    "code": "3287",
+    "name": "星野リゾート・リート投資法人",
+    "kenri_year": 2026,
+    "kenri_month": 10,
+    "firms": {}
   }
 }
