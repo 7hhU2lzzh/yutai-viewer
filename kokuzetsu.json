@@ -34803,5 +34803,19 @@
     "kenri_year": 2026,
     "kenri_month": 12,
     "firms": {}
+  },
+  "2026_3_3231": {
+    "code": "3231",
+    "name": "野村不動産ホールディングス",
+    "kenri_year": 2026,
+    "kenri_month": 3,
+    "firms": {}
+  },
+  "2026_3_9625": {
+    "code": "9625",
+    "name": "セレスポ",
+    "kenri_year": 2026,
+    "kenri_month": 3,
+    "firms": {}
   }
 }
